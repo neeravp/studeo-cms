@@ -1,0 +1,24 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 8
+    paths:
+        - Actions
+        - Console
+        - Contracts
+        - Data
+        - Enums
+        - Events
+        - Exceptions
+        - Models
+        - Queries
+        - Rules
+        - Services
+        - Support
+        - Cms.php
+        - CmsServiceProvider.php
+        - config
+        - database
+        - tests
+    treatPhpDocTypesAsCertain: false
