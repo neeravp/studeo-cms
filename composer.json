@@ -12,7 +12,7 @@
         "illuminate/routing": "^13.0",
         "illuminate/support": "^13.0",
         "illuminate/validation": "^13.0",
-        "studeo/content": "^0.1",
+        "studeo/content": "^0.2",
         "studeo/seo": "^0.1"
     },
     "require-dev": {

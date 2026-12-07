@@ -4,7 +4,7 @@ Headless, presentation-agnostic CMS consumer package for Laravel built on `stude
 
 ## Status
 
-Published for the maintainer's own use and offered as-is under the MIT license. The version line is `0.x`: a minor release may break, so pin `^0.1`. Issues and pull requests may go unanswered; forks are welcome. Security reports go through the private reporting route in [SECURITY.md](SECURITY.md).
+Published for the maintainer's own use and offered as-is under the MIT license. The version line is `0.x`: a minor release may break, so pin `^0.2`. Issues and pull requests may go unanswered; forks are welcome. Security reports go through the private reporting route in [SECURITY.md](SECURITY.md).
 
 ## Table of Contents
 
@@ -31,7 +31,7 @@ Published for the maintainer's own use and offered as-is under the MIT license. 
 Install the package with Composer and run the installer command:
 
 ```bash
-composer require studeo/cms:^0.1
+composer require studeo/cms:^0.2
 php artisan cms:install --frontend=livewire
 ```
 
